@@ -1,0 +1,38 @@
+/* Element Selector */
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 20px;
+}
+
+/* Class Selector */
+.section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* ID Selector */
+#header {
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Group Selector */
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+/* Descendant Selector */
+nav ul li a {
+    font-size: 18px;
+}
+
+/* Pseudo-class Selector */
+nav ul li a:hover {
+    text-decoration: underline;
+}
